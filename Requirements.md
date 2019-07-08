@@ -18,4 +18,10 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
+* [[User Story: Multiple Image Uploader | user-story-imagegallery-1]]
+* [[User Story: Desktop User | user-story-imagegallery-2]]
+* [[User Story: Big Image Uploader | user-story-imagegallery-3]]
+* [[User Story: Image Downloader | user-story-imagegallery-4]]
+  
+
 * [[View Public Website | user-story:-view-public-website]]
