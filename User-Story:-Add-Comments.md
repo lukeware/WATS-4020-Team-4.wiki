@@ -1,0 +1,10 @@
+**Story:** As a user, I want to be able to add comments, so that I can share my thoughts and opinions on poems and have conversations with other users.
+
+**Estimated Size:** size
+
+**Acceptance Criteria:**
+
+* An option to comment will be available on every poem.
+* Clicking on "comments" will open a text field.
+* A user can enter text into the field.
+* After entering comments, a user can click a "post comments" button.
