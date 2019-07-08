@@ -1,0 +1,7 @@
+**Story:** As a desktop user, I want to be able to cycle through images in the Image Gallery using my keyboard, so that I don't have to use my mouse.
+
+**Estimated Size:** Low.
+
+**Acceptance Criteria:**
+
+* User is able to scroll through the Image Gallery using pre-assigned keys (left and right arrow).
