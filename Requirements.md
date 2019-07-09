@@ -15,6 +15,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 * [[Server Requirements | server-requirements]]
 * [[Image Gallery Requirements | requirements-imagegallery]]
 * [[User Profile Requirements | Requirements-User-Profile]]
+* [[Accessibility Requirements | Requirements-Accessibility]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
