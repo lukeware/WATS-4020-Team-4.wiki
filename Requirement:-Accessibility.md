@@ -1,6 +1,6 @@
-# Accessibility Support:
+## Accessibility Support:
 
-## Description: 
+### Description: 
 The site will be compliant with WAI-ARIA and WCAG 2.O accessibility standards.
 ### Requirements:
 * Content shall be available to all users
