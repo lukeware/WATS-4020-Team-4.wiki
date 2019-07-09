@@ -26,6 +26,7 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Create Profile | User-Story:-Create-Profile]]
 * [[Add Comments | User-Story:-Add-Comments]]
 * [[Monitor Comments | User-Story:-Monitor-Comments]]
+* [[Revise Favorites | User-Story:-Revise-Favorites]]
   
 
 * [[View Public Website | user-story:-view-public-website]]
