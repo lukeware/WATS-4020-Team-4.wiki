@@ -23,6 +23,9 @@ Please use the User Story Template to submit user stories and link them here.
 * [[User Story: Desktop User | user-story-imagegallery-2]]
 * [[User Story: Big Image Uploader | user-story-imagegallery-3]]
 * [[User Story: Image Downloader | user-story-imagegallery-4]]
+* [[Create Profile | User-Story:-Create-Profile]]
+* [[Add Comments | User-Story:-Add-Comments]]
+* [[Monitor Comments | User-Story:-Monitor-Comments]]
   
 
 * [[View Public Website | user-story:-view-public-website]]
