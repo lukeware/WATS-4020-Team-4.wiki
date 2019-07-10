@@ -29,6 +29,8 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Add Comments | User-Story:-Add-Comments]]
 * [[Monitor Comments | User-Story:-Monitor-Comments]]
 * [[Revise Favorites | User-Story:-Revise-Favorites]]
-  
-
 * [[View Public Website | user-story:-view-public-website]]
+* [[User Story Navigation: All Users]]
+* [[User Story Navigation: New User]]
+* [[User Story Navigation: Returning User]]
+* [[User Story Navigation: Site Administrator]]
