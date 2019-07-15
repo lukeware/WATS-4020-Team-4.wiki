@@ -1,6 +1,7 @@
 **Story:** As a user uploading images, I want to be able to upload a set of images at the same time, so that I do not have to do it one at a time.
 
-**Estimated Size:** Moderate to High; depending on the framework, this could be difficult.
+**Estimated Size:**
+* Large (lg) - AA (originally described as "Moderate to High")
 
 **Acceptance Criteria:**
 
