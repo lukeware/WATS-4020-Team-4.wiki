@@ -1,6 +1,7 @@
 **Story:** As a user, I want to be able to navigate easily between the different sections so that I don't get lost or discouraged and leave the site altogether
 
 **Estimated Size:** Less than 1MB
+* Small (sm) - AA
 
 **Acceptance Criteria:**
 
