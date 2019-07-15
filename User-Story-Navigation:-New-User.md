@@ -1,6 +1,7 @@
 **Story:** As a new user, I want to be able to know what your site is about so that I know this is where I need to be.
 
 **Estimated Size:** Less than 1MB
+* X-small (xsm) -AA
 
 **Acceptance Criteria:**
 
