@@ -1,6 +1,7 @@
 **Story:** As a desktop user, I want to be able to cycle through images in the Image Gallery using my keyboard, so that I don't have to use my mouse.
 
-**Estimated Size:** Low.
+**Estimated Size:** 
+* Small (sm) - AA (originally described as "Low.")
 
 **Acceptance Criteria:**
 
