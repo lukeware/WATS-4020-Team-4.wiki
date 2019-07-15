@@ -1,6 +1,7 @@
 **Story:** As a returning user with an account, I want to be able to revise my list of favorites, so that my list reflects my current favorite poems.
 
 **Estimated Size:** size
+* Medium (md) -AA
 
 **Acceptance Criteria:**
 
