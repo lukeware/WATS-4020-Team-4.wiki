@@ -1,6 +1,7 @@
 **Story:** As a user, I want to be able to create a user profile, so that I can be part of this virtual community and create and maintain a list of favorite poems.
 
 **Estimated Size:** size
+* Large (lg) -AA
 
 **Acceptance Criteria:**
 
