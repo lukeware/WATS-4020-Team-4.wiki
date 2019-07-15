@@ -1,6 +1,7 @@
 **Story:** As a site administrator, I want to monitor comments before they are posted, so that our site is a welcoming place for visitors and misuse/abuse is discouraged.
 
 **Estimated Size:** size
+* Medium (md) -AA
 
 **Acceptance Criteria:**
 
