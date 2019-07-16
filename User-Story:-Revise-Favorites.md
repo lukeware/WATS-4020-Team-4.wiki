@@ -2,6 +2,7 @@
 
 **Estimated Size:** size
 * Medium (md) -AA
+* Medium (md) - KG
 
 **Acceptance Criteria:**
 
