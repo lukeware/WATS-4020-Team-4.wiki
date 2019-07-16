@@ -2,6 +2,7 @@
 
 **Estimated Size:** size
 * Large (lg) -AA
+* Large (lg) - KG
 
 **Acceptance Criteria:**
 
