@@ -1,6 +1,7 @@
 **Story:** As a site administrator, I want to be able to access the navigation content so that I can update & edit as necessary.
 
 **Estimated Size:** Less than 1MB
+* Small (sm) - KG
 
 **Acceptance Criteria:**
 
