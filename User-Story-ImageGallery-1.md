@@ -2,6 +2,7 @@
 
 **Estimated Size:**
 * Large (lg) - AA (originally described as "Moderate to High")
+* Large (lg) - KG
 
 **Acceptance Criteria:**
 
