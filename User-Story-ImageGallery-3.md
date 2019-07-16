@@ -2,6 +2,7 @@
 
 **Estimated Size:**
 * Medium (md) -AA (originally said "Medium; will likely require a framework that supports resizing images.")
+* Medium (md) - KG
 
 **Acceptance Criteria:**
 
