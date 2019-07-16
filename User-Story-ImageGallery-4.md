@@ -2,7 +2,6 @@
 
 **Estimated Size:**
 * X-small (xsm) OR Large (lg), depending on whether or not the images are digitally watermarked. (Originally said: "Low to high; if image watermarking is implemented, it will require more sophisticated frameworks/technology.")
-* Small (sm) - KG
 
 **Acceptance Criteria:**
 
