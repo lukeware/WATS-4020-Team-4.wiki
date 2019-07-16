@@ -2,6 +2,7 @@
 
 **Estimated Size:**
 * x-small (xsm) - AA
+* xsm - KG
 
 **Acceptance Criteria:**
 
