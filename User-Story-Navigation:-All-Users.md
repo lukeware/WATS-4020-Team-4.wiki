@@ -4,6 +4,7 @@
 * Small (sm) - AA
 * Small (sm) - KG
 * Small (sm) - CC
+* Small (sm) - LP
 
 **Acceptance Criteria:**
 
