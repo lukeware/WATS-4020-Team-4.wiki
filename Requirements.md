@@ -34,3 +34,7 @@ Please use the User Story Template to submit user stories and link them here.
 * [[User Story Navigation: New User | user-story-navigation:-new-user]]
 * [[User Story Navigation: Returning User | user-story-navigation:--returning-user]]
 * [[User Story Navigation: Site Administrator | user-story-navigation:-site-administrator]]
+* [User Story: Keyboard Only User ](https://github.com/lukeware/WATS-4020-Team-4/wiki/User-Story:-Keyboard-Only-User)
+* [User Story: Low Vision](https://github.com/lukeware/WATS-4020-Team-4/wiki/User-Story:-Low-Vision)
+* [User Story: Screen Reader](https://github.com/lukeware/WATS-4020-Team-4/wiki/User-Story:-Screen-Reader)
+* [User Story: Color blindness](https://github.com/lukeware/WATS-4020-Team-4/wiki/User-Story:-Color-blindness)
