@@ -3,6 +3,7 @@
 **Estimated Size:** Less than 1MB
 * Medium (md) -AA
 * Large (lg) - KG
+* Medium (md) - CC
 
 **Acceptance Criteria:**
 
