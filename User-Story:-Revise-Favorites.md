@@ -4,6 +4,7 @@
 * Medium (md) -AA
 * Medium (md) - KG
 * Medium (md) - CC
+* Medium (md) - LP
 
 **Acceptance Criteria:**
 
