@@ -3,6 +3,7 @@
 **Estimated Size:** Less than 1MB
 * Small (sm) - AA
 * Small (sm) - KG
+* Small (sm) - CC
 
 **Acceptance Criteria:**
 
