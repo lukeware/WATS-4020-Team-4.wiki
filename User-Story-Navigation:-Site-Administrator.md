@@ -2,6 +2,7 @@
 
 **Estimated Size:** Less than 1MB
 * Small (sm) - KG
+* Medium (md) - LP
 
 **Acceptance Criteria:**
 
