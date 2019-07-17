@@ -3,6 +3,7 @@
 **Estimated Size:** 
 * Small (sm) - AA (originally described as "Low.")
 * Small (sm) - KG
+* Small (sm) - CC 
 
 **Acceptance Criteria:**
 
