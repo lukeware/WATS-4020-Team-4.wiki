@@ -4,6 +4,7 @@
 * Large (lg) - AA (originally described as "Moderate to High")
 * Large (lg) - KG
 * Large (lg) - CC
+* Large (lg) - LP
 
 **Acceptance Criteria:**
 
