@@ -3,6 +3,7 @@
 **Estimated Size:** Less than 1MB
 * X-small (xsm) -AA
 * X-small (xsm) - KG
+* X-small (xsm) - CC
 
 **Acceptance Criteria:**
 
