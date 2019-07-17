@@ -4,7 +4,7 @@
 * Large (lg) -AA
 * Large (lg) - KG
 * X-Large (xlg) - CC 
-
+* Large (lg) - LP
 **Acceptance Criteria:**
 
 * User can enter their email in a form to request an account.
