@@ -4,6 +4,7 @@
 * X-small (xsm) -AA
 * X-small (xsm) - KG
 * Large (lg) - CC
+* X-small (xsm) -LP
 
 **Acceptance Criteria:**
 
