@@ -32,5 +32,5 @@ Please use the User Story Template to submit user stories and link them here.
 * [[View Public Website | user-story:-view-public-website]]
 * [[User Story Navigation: All Users | user-story-navigation:-all-users]]
 * [[User Story Navigation: New User | user-story-navigation:-new-user]]
-* [[User Story Navigation: Returning User | user-story-navigation:-returning-user]]
+* [[User Story Navigation: Returning User | user-story-navigation:--returning-user]]
 * [[User Story Navigation: Site Administrator | user-story-navigation:-site-administrator]]
